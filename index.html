@@ -320,11 +320,11 @@ html{color-scheme:light}
 .top .brow .bm{margin:0}
 .credit .ver{color:inherit}
 .credit{color:#555A64}
-.top .in{position:relative}.vtag{position:absolute;top:2px;right:4px;z-index:2;font:800 .72rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--rust);padding:4px 8px;border-radius:999px;background:var(--metal);border:1px solid #8D949F;border-top-color:#fff;border-bottom-color:#78808B;box-shadow:0 1px 2px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.8)}
+.top .in{position:relative}.vtag{display:block;width:max-content;margin:-8px 18% 8px auto;transform:rotate(-3deg);font:400 clamp(1.3rem,6vw,1.6rem)/1 "Caveat Brush","Brush Script MT",cursive;background:linear-gradient(100deg,#2B3FA0 0%,#6A3FD6 24%,#B0185A 46%,#E4572E 70%,#F2B705 94%) 100% 0/280px 100% no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;-webkit-text-stroke:.4px rgba(70,25,10,.45);filter:drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 4px rgba(255,255,255,.95)) drop-shadow(0 2px 3px rgba(0,0,0,.25))}
 </style>
 </head>
 <body>
-<header class="top"><div class="in"><span class="vtag ver">v1.1</span><h1>Alquimia Acrílica</h1><div class="brow"><label class="bm"><select id="br" aria-label="Marca de pintura" data-i18n-al="brandAria"></select></label><label class="lgw"><select id="lg" aria-label="Idioma" data-i18n-al="langAria"></select></label></div></div></header>
+<header class="top"><div class="in"><h1>Alquimia Acrílica</h1><div class="vtag ver">v1.1</div><div class="brow"><label class="bm"><select id="br" aria-label="Marca de pintura" data-i18n-al="brandAria"></select></label><label class="lgw"><select id="lg" aria-label="Idioma" data-i18n-al="langAria"></select></label></div></div></header>
 <main>
 <div class="card" id="pal"><div class="menu"><button class="sec" id="bt"><span><span data-i18n="myTubes">Mis tubos</span><span id="cnt" hidden></span></span></button><button class="sec" id="bc"><span><span data-i18n="myColors">Mis colores</span> (<span id="ccnt">0</span>)</span></button><button class="sec" id="bx"><span data-i18n="export">Exportar</span></button></div></div>
 
