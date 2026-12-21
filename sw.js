@@ -1,5 +1,5 @@
 // Service worker: primero red (para recibir actualizaciones) y, sin conexión, caché.
-const V = "alquimia-v19";
+const V = "alquimia-v20";
 const CORE = ["./", "index.html", "manifest.json", "icon-192.png", "icon-512.png", "logo.png"];
 
 self.addEventListener("install", e => {
