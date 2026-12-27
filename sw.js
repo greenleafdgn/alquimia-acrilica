@@ -1,6 +1,6 @@
 // Service worker: primero red (para recibir actualizaciones) y, sin conexión, caché.
-const V = "alquimia-v26";
-const CORE = ["./", "index.html", "manifest.json", "contar.js", "icon-192.png", "icon-512.png", "logo.png"];
+const V = "alquimia-v27";
+const CORE = ["./", "index.html", "manifest.json", "contar.js", "icono-pintor-192.png", "icono-pintor-512.png", "logo.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
